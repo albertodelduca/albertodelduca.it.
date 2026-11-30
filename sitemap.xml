@@ -206,4 +206,28 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://albertodelduca.it/ansia-attacchi-di-panico.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://albertodelduca.it/en/anxiety-panic-attacks.html"/>
   </url>
+  <url>
+    <loc>https://albertodelduca.it/terapia-di-coppia.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albertodelduca.it/terapia-di-coppia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albertodelduca.it/en/couples-therapy.html"/>
+  </url>
+  <url>
+    <loc>https://albertodelduca.it/en/couples-therapy.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albertodelduca.it/terapia-di-coppia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albertodelduca.it/en/couples-therapy.html"/>
+  </url>
+  <url>
+    <loc>https://albertodelduca.it/genitori-adolescenti.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albertodelduca.it/genitori-adolescenti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albertodelduca.it/en/parents-of-teenagers.html"/>
+  </url>
+  <url>
+    <loc>https://albertodelduca.it/en/parents-of-teenagers.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albertodelduca.it/genitori-adolescenti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albertodelduca.it/en/parents-of-teenagers.html"/>
+  </url>
 </urlset>
