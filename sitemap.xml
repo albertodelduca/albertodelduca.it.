@@ -130,4 +130,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://albertodelduca.it/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://albertodelduca.it/informativa-privacy.html"/>
   </url>
+  <url>
+    <loc>https://albertodelduca.it/domande-frequenti.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albertodelduca.it/domande-frequenti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albertodelduca.it/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albertodelduca.it/domande-frequenti.html"/>
+  </url>
+  <url>
+    <loc>https://albertodelduca.it/en/faq.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albertodelduca.it/domande-frequenti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albertodelduca.it/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albertodelduca.it/domande-frequenti.html"/>
+  </url>
 </urlset>
