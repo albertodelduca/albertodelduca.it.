@@ -194,4 +194,16 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://albertodelduca.it/dopo-un-evento-critico.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://albertodelduca.it/en/after-a-critical-event.html"/>
   </url>
+  <url>
+    <loc>https://albertodelduca.it/ansia-attacchi-di-panico.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albertodelduca.it/ansia-attacchi-di-panico.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albertodelduca.it/en/anxiety-panic-attacks.html"/>
+  </url>
+  <url>
+    <loc>https://albertodelduca.it/en/anxiety-panic-attacks.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albertodelduca.it/ansia-attacchi-di-panico.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albertodelduca.it/en/anxiety-panic-attacks.html"/>
+  </url>
 </urlset>
