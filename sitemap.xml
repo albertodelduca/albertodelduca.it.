@@ -182,4 +182,16 @@
     <loc>https://albertodelduca.it/articoli/peso-arriva-settimane-dopo-evento-critico.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
+  <url>
+    <loc>https://albertodelduca.it/dopo-un-evento-critico.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albertodelduca.it/dopo-un-evento-critico.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albertodelduca.it/en/after-a-critical-event.html"/>
+  </url>
+  <url>
+    <loc>https://albertodelduca.it/en/after-a-critical-event.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albertodelduca.it/dopo-un-evento-critico.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://albertodelduca.it/en/after-a-critical-event.html"/>
+  </url>
 </urlset>
