@@ -450,4 +450,10 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://albertodelduca.it/fr/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://albertodelduca.it/articoli/"/>
   </url>
+  <url>
+    <loc>https://albertodelduca.it/articoli/primo-colloquio-come-si-svolge.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://albertodelduca.it/articoli/primo-colloquio-come-si-svolge.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://albertodelduca.it/articoli/primo-colloquio-come-si-svolge.html"/>
+  </url>
 </urlset>
