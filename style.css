@@ -430,3 +430,11 @@ button:focus-visible {
 /* Foto verticale 2:3 in "Chi sono": non ritagliare */
 .ritratto.foto-chi-sono { aspect-ratio: 2 / 3; object-position: 50% 50%; }
 @media (max-width: 44rem) { .ritratto.foto-chi-sono { aspect-ratio: 2 / 3; max-width: 14rem; } }
+
+/* Avviso di lingua (solo browser in inglese o francese) */
+.avviso-lingua { display: flex; align-items: center; justify-content: center; gap: .75rem; padding: .6rem 1rem; background: var(--abisso); color: var(--schiuma); font-size: .95rem; }
+.avviso-lingua p { margin: 0; }
+.avviso-lingua a { color: var(--schiuma); font-weight: 600; text-decoration: underline; text-underline-offset: .15em; }
+.avviso-lingua button { flex: none; min-width: 2.75rem; min-height: 2.75rem; border: 0; background: transparent; color: var(--schiuma); font-size: 1.4rem; line-height: 1; cursor: pointer; border-radius: 999px; }
+.avviso-lingua button:hover { background: rgba(244, 247, 246, .15); }
+.avviso-lingua a:focus-visible, .avviso-lingua button:focus-visible { outline: 2px solid var(--schiuma); outline-offset: 2px; }
