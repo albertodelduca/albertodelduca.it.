@@ -182,6 +182,7 @@ button:focus-visible {
   margin: 0 0 1.75rem;
 }
 
+.azioni-mail { margin: 1.25rem 0 0; }
 /* Pulsanti */
 .azioni {
   display: flex;
